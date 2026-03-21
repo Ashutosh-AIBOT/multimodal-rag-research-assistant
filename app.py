@@ -448,6 +448,8 @@ def render_research_tab(keys: dict):
 
             # ── Tabbed results ────────────────────────────────────────────────
             from src.ui_components import (
+import utils.transport
+import utils.session
                 render_papers_section, render_books_section,
                 render_repos_section, render_websites_section,
                 render_videos_section,
